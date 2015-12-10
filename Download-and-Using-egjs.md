@@ -1,9 +1,9 @@
-# Installation and Using egjs
+# Download and Using egjs
 ## Table of Contents
 1. [How to Install](#1-egjs-download)
 2. [How to use](#%EC%82%AC%EC%9A%A9-%ED%95%98%EA%B8%B0)
 
-## How to Install
+## How to download
 ### 1. egjs Download
 For latest version, check out  
 https://egjs.github.io/latest/dist/
