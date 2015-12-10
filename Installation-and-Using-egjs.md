@@ -1,4 +1,4 @@
-# Download and Using egjs
+# Installation and Using egjs
 ## Table of Contents
 1. [How to Install](#1-egjs-download)
 2. [How to use](#%EC%82%AC%EC%9A%A9-%ED%95%98%EA%B8%B0)
