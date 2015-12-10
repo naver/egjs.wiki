@@ -17,7 +17,6 @@ https://egjs.github.io/latest/dist/
   - For specific version : `https://egjs.github.io/[VERSION]/dist/eg.min.js`
 
 ### with Bower
-
 ```bash
 # Intall bower (if not installed)
 # install bower globally (admin account required)
@@ -25,4 +24,10 @@ $ npm install bower -g
 
 # then intall egjs using bower
 $ bower install egjs
+```
+
+### with Npm
+```bash
+# intall egjs using npm
+$ npm install egjs
 ```
