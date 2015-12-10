@@ -104,24 +104,24 @@ Download Outlayer from [https://github.com/metafizzy/outlayer/].
 > 만약, egjs를 사용하는 서비스에서 eg.infiniteGrid를 사용하지 않을 경우,
 egjs-cli의 선택 다운로드를 이용하여 제거 할수 있다.
 
-## 사용 하기
-### 1. 의존성 라이브러리를 추가한다.
-#### 1) jQuery를 추가한다.
+## How to use
+### 1. include dependency library
+#### 1) include jQuery
 ```html
 <!-- jQuery -->
 <script src="bower_components/jquery/jquery.js"></script>
 ```
-#### 2) eg.MovableCoord, eg.Flicking을 사용하는 경우, hammerjs를 추가한다.
+#### 2) If you use eg.MovableCoord or eg.Flicking, you should include hammer.js 
 ```html
-<!-- hammerjs (eg.MovableCoord, eg.Flicking 사용시에 추가) -->
+<!-- hammerjs (When you use eg.MovableCoord or eg.Flicking) -->
 <!--[if IE 8]>
 <script type="text/javascript" src="hammerjs.compatible.js"></script>
 <![endif]-->
 <script src="bower_components/hammer.js/hammer.js"></script>
 ```
-#### 3) eg.InfiniteGrid를 사용하는 경우, outlayer를 추가한다.
+#### 3) If you use eg.InfiniteGrid, you should include outlayer
 ```html
-<!-- outlayer (eg.InfiniteGrid 사용시 추가) -->
+<!-- outlayer (When you use eg.InfiniteGrid) -->
 <script src="bower_components/get-style-property/get-style-property.js"></script>
 <script src="bower_components/get-size/get-size.js"></script>
 <script src="bower_components/matches-selector/matches-selector.js"></script>
@@ -132,8 +132,7 @@ egjs-cli의 선택 다운로드를 이용하여 제거 할수 있다.
 <script src="bower_components/outlayer/item.js"></script>
 <script src="bower_components/outlayer/outlayer.js"></script>
 ```
-### 2. egjs를 추가한다.
+### 2. include jQuery
 ```html
-<!-- egjs 추가 -->
 <script src="dist/eg.js"></script>
 ```
