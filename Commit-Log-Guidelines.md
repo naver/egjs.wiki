@@ -11,7 +11,7 @@ Commit message consists of a **header**, a **body** and a **footer**. The subjec
 <footer>
 ```
 
-### Type
+### Types
 Must be one of the following:
 * **feat**: A new feature
 * **fix**: A bug fix
