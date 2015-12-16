@@ -1,6 +1,6 @@
 # Download and Using egjs
 ## Table of Contents
-1. [How to download](#1-egjs-download)
+1. [How to download](#how-to-download)
 2. [How to use](#2-download-dependency-library)
 
 ## How to download
