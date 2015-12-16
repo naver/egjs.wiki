@@ -69,39 +69,39 @@ http://hammerjs.github.io/getting-started/
 
 - uncompressed (for development) : http://hammerjs.github.io/dist/hammer.js
 - compressed (for production) : http://hammerjs.github.io/dist/hammer.min.js 
-- downloading hammer.js using bower
+- downloading hammerjs using bower
 ```
 bower install hammer.js
 ```
 
-you can see following message when you didn't include hammer.js library.
+you can see following message when you didn't include hammerjs library.
 ```
 [egjs] The 3rd argument of movableCoord is missing.
 Download Hammer from [http://hammerjs.github.io/].
 ```
 
-> Suppot IE8
+> Suppot IE8  
 hammerjs support IE9+ [link](http://hammerjs.github.io/browser-support/)  
-if you want to use hammer.js in IE8, you should include `hammerjs-compatible` before using
+if you want to use hammer.js in IE8, you should include `hammerjs-compatible` before using  
 For more information about hammerjs-compatible, please check following link.  
-https://oss.navercorp.com/egjs/hammerjs-compatible
+https://oss.navercorp.com/egjs/hammerjs-compatible  
 
 #### outlayer
-egjs의 `eg.infiniteGrid`를 사용할 경우 `outlayer`를 다운로드 후 추가한다.  
-bower나 npm을 이용하여 outlayer를 설치한다.  
+`eg.infiniteGrid` component requires `outlayer` library before using.  
+
+For more information about outlayer download, please check following link.  
 https://github.com/metafizzy/outlayer#install
 ```
 bower install outlayer
 npm install outlayer
 ```
 
-outlayer를 추가하지 않을 경우, 개발자 도구에서 다음과 같은 콘솔 메시지를 볼 수 있다.
+you can see following message when you didn't include outlayer library.
 ```
 [egjs] The 4th argument of infiniteGrid is missing.
 Download Outlayer from [https://github.com/metafizzy/outlayer/].
 ```
-> 만약, egjs를 사용하는 서비스에서 eg.infiniteGrid를 사용하지 않을 경우,
-egjs-cli의 선택 다운로드를 이용하여 제거 할수 있다.
+
 
 ## How to use
 ### 1. Load dependency library before eg.js(or eg.min.js) load.
