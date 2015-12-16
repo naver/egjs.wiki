@@ -5,7 +5,7 @@
 
 ## How to download
 ### 1. egjs Download
-For latest version, check out  
+For latest version, check out    
 https://egjs.github.io/latest/dist/
 
 #### Uncompressed (for development)
@@ -16,7 +16,8 @@ https://egjs.github.io/latest/dist/
   - Latest : https://egjs.github.io/latest/dist/eg.min.js
   - For specific version : `https://egjs.github.io/[VERSION]/dist/eg.min.js`
 
-#### with Bower
+#### Downloading egjs using Bower
+egjs is registered as a package with Bower. You can install the latest version of egjs with the command.
 ```bash
 # Intall bower (if not installed)
 # install bower globally (admin account required)
@@ -26,19 +27,19 @@ $ npm install bower -g
 $ bower install egjs
 ```
 
-#### with Npm
+#### Downloading egjs using Npm
+egjs is registered as a package with Npm. You can install the latest version of egjs with the command.
 ```bash
 # intall egjs using npm
 $ npm install egjs
 ```
 
 #### Using egjs-cli
+egjs is composed of many components and they have many dependencies.
+if you want to create custom build, use `egjs-cli`
+
 For more information, please check following link.  
 https://oss.navercorp.com/egjs/egjs-cli
-
-```
-egjs create
-```
 
 ### 2. Download dependency library
 egjs has following dependencies.
@@ -50,41 +51,39 @@ egjs has following dependencies.
 
  
 #### jQuery
-egjs는 jQuery 기반으로 작성됐으며, jQuery 라이브러리를 다운로드 후 추가해야한다.  
-jQuery 설치에 대해서는 다음 url을 참조한다.  
+egjs requires `jQuery` library before using.
+For more information about jQuery download, please check following link.  
 http://jquery.com/download/
 
-jQuery를 추가하지 않았을 경우, 개발자 도구에서 다음과 같은 콘솔 메시지를 볼 수 있다.
+you can see following message when you didn't include jQuery library.
 ```
 [egjs] The 1st argument of eg is missing.
 Download jQuery from [http://jquery.com/].
 ```
 
 #### hammerjs
-egjs의 `eg.MovableCoord, eg.Flicking`을 사용할 경우에는 `hammerjs`를 다운 받아서 추가해야한다.
-hammerjs 설치에 대해서는 다음 url을 참조한다.  
+`eg.MovableCoord` and `eg.Flicking` components require `hammerjs` library before using.
+
+For more information about Hammerjs download, please check following link.  
 http://hammerjs.github.io/getting-started/
 
-- Uncompressed (for development) : http://hammerjs.github.io/dist/hammer.js
+- uncompressed (for development) : http://hammerjs.github.io/dist/hammer.js
 - compressed (for production) : http://hammerjs.github.io/dist/hammer.min.js 
-- bower 이용
+- downloading hammer.js using bower
 ```
 bower install hammer.js
 ```
 
-hammerjs를 추가하지 않을 경우, 개발자 도구에서 다음과 같은 콘솔 메시지를 볼 수 있다.
+you can see following message when you didn't include hammer.js library.
 ```
 [egjs] The 3rd argument of movableCoord is missing.
 Download Hammer from [http://hammerjs.github.io/].
 ```
 
-> 1. egjs-cli의 선택다운로드  
-만약, egjs를 사용하는 서비스에서 eg.MovableCoord이나 eg.Flicking을 사용하지 않을 경우,
-`egjs-cli의 선택 다운로드를 이용해 제거 할 수 있다.
-> 2. IE8 지원  
-hammerjs는 IE9부터 정식지원 한다. [링크](http://hammerjs.github.io/browser-support/)  
-하지만, IE8에서 사용하고자 한다면, hammerjs-compatible을 추가로 다운로드 한다.
-hammerjs-compatible에 대한 상세한 내용은 다음 링크를 참조한다.  
+> Suppot IE8
+hammerjs support IE9+ [link](http://hammerjs.github.io/browser-support/)  
+if you want to use hammer.js in IE8, you should include `hammerjs-compatible` before using
+For more information about hammerjs-compatible, please check following link.  
 https://oss.navercorp.com/egjs/hammerjs-compatible
 
 #### outlayer
