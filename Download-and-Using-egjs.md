@@ -27,13 +27,6 @@ $ npm install bower -g
 $ bower install egjs
 ```
 
-#### Downloading egjs using Npm
-egjs is registered as a package with Npm. You can install the latest version of egjs with the command.
-```bash
-# intall egjs using npm
-$ npm install egjs
-```
-
 #### Using egjs-cli
 egjs is composed of many components and they have many dependencies.
 if you want to create custom build, use `egjs-cli`
