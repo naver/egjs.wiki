@@ -33,10 +33,10 @@ The body should include the motivation for the change and contrast this with pre
 ## Footer(Optional)
 The footer should contain any **reference** about Breaking Changes. Mostly, it could be GitHub issues that related with the change.
 
-**reference** shuld start with the word ```ref```. If it is GitHub issue reference, It should GitHub issee number with ```g``` means GitHub.
+**reference** should start with the word ```Ref```. If it is GitHub issue reference, It should be GitHub issue number with `#`.
 ```
-ref g-123 //reference of GitHub issue
-ref http://forum.jquery.com/topic/jquery-v1-11-3-memory-leak //external reference
+Ref #123 //reference of GitHub issue
+Ref http://forum.jquery.com/topic/jquery-v1-11-3-memory-leak //external reference
 ```
 
 ## Eaxmples
@@ -45,19 +45,19 @@ fix(movableCoord): update aborting animation logic
 
 Abort the animating post process when "tap" occurs or velocity is zero at inside border.
 
-ref g-30
+Ref #30
 ```
 ```
 refector(persist): Remove plugin.js
 
 The plugin.js did not have to include project. It developing.
 
-ref g-108
+Ref #108
 ```
 ```
 test(movableCoord, flicking): event test for tap gesture
 
-ref g-30
+Ref #30
 ```
 ```
 style(movableCoord): Changed some code styles
