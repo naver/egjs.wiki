@@ -77,7 +77,7 @@ Download Hammer from [http://hammerjs.github.io/].
 hammerjs support IE9+ [link](http://hammerjs.github.io/browser-support/)  
 if you want to use hammer.js in IE8, you should include `hammerjs-compatible` before using  
 For more information about hammerjs-compatible, please check following link.  
-https://oss.navercorp.com/egjs/hammerjs-compatible  
+https://github.com/egjs/hammerjs-compatible  
 
 #### outlayer
 `eg.infiniteGrid` component requires `outlayer` library before using.  
