@@ -32,7 +32,7 @@ egjs is composed of many components and they have many dependencies.
 if you want to create custom build, use `egjs-cli`
 
 For more information, please check following link.  
-https://oss.navercorp.com/egjs/egjs-cli
+https://github.com/egjs/egjs-cli
 
 ### 2. Download dependency library
 egjs has following dependencies.
