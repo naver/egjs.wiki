@@ -32,7 +32,7 @@ egjs is composed of many components and they have many dependencies.
 if you want to create custom build, use `egjs-cli`
 
 For more information, please check following link.  
-https://github.com/egjs/egjs-cli
+https://github.com/naver/egjs-cli
 
 ### 2. Download dependency library
 egjs has following dependencies.
@@ -77,7 +77,7 @@ Download Hammer from [http://hammerjs.github.io/].
 hammerjs support IE9+ [link](http://hammerjs.github.io/browser-support/)  
 if you want to use hammer.js in IE8, you should include `hammerjs-compatible` before using  
 For more information about hammerjs-compatible, please check following link.  
-https://github.com/egjs/hammerjs-compatible  
+https://github.com/naver/hammerjs-compatible  
 
 #### outlayer
 `eg.infiniteGrid` component requires `outlayer` library before using.  
