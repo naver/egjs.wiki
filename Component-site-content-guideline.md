@@ -10,7 +10,7 @@ Currently there is no place for getting detailed description of each component. 
 * Use jQuery more than native javascript
 
 ## Required contents
-The contents of site will be vary by components but list below is mandatory.
+The contents of site will be vary by components but listed below are mandatory.
 
 * egjs site link
 * component name
