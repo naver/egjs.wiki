@@ -15,7 +15,7 @@ The contents of site will be vary by components but listed below are mandatory.
 * egjs site link
 * component name
 * short description
-* feature
+* features
 * demos
 * usage(getting started)
 * browser support
