@@ -22,3 +22,45 @@ The contents of site will be vary by components but listed below are mandatory.
 * download button
 * egjs github repo link
 * egjs api document link
+
+## Detailed guide
+
+### egjs site link
+* http://egjs.github.io/main/
+
+### component name
+* If it's component, put "eg." prefix and Initial letter is capital. (example: eg.Persist)
+* If it's jQuery expansion, use camelCase with capital Initial letter (example: Rotate) 
+
+### short description
+* Sync with description at http://egjs.github.io/main/
+* one sentence. or shorter
+* place next to component name
+
+### feature
+* list description of the features and characteristics.
+
+### demos
+* demo title
+* description
+* working component
+* code snippet
+
+### usage(getting started)
+1. import dependency files
+2. import component file
+3. (option) prepare markup
+4. (option) prepare style
+5. initialize component
+6. merged html including 1~5 step (for copy and paste)
+
+### browser support
+* table form 
+* http://jquery.com/browser-support/ 
+
+### download button
+* serve packaged(including external dependency except jQuery) component file.
+* or serve packaged(including external dependency except jQuery) eg file.
+### View on github  button
+### Document button
+
