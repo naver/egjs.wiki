@@ -61,6 +61,8 @@ The contents of site will be vary by components but listed below are mandatory.
 ### download button
 * serve packaged(including external dependency except jQuery) component file.
 * or serve packaged(including external dependency except jQuery) eg file.
-### View on github  button
+
+### View on github button
+
 ### Document button
 
