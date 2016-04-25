@@ -26,14 +26,14 @@ The contents of site will be vary by components but listed below are mandatory.
 ## Detailed guide
 
 ### egjs site link
-* http://egjs.github.io/main/
+* http://naver.github.io/egjs/
 
 ### component name
 * If it's component, put "eg." prefix and Initial letter is capital. (example: eg.Persist)
 * If it's jQuery expansion, use camelCase with capital Initial letter (example: Rotate) 
 
 ### short description
-* Sync with description at http://egjs.github.io/main/
+* Sync with description at http://naver.github.io/egjs/
 * one sentence. or shorter
 * place next to component name
 
