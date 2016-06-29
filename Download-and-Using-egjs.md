@@ -6,15 +6,15 @@
 ## How to download
 ### 1. egjs Download
 For latest version, check out    
-https://egjs.github.io/latest/dist/
+https://naver.github.io/egjs/latest/dist
 
 #### Uncompressed (for development)
-  - Latest : https://egjs.github.io/latest/dist/eg.js  
-  - For specific version :  `https://egjs.github.io/[VERSION]/dist/eg.js  `
+  - Latest : https://naver.github.io/egjs/latest/dist/eg.js 
+  - For specific version :  `https://naver.github.io/egjs/[VERSION]/dist/eg.js  `
 
 #### Compressed (for production)
-  - Latest : https://egjs.github.io/latest/dist/eg.min.js
-  - For specific version : `https://egjs.github.io/[VERSION]/dist/eg.min.js`
+  - Latest : https://naver.github.io/egjs/latest/dist/eg.min.js
+  - For specific version : `https://naver.github.io/egjs/[VERSION]/dist/eg.min.js`
 
 #### Downloading egjs using Bower
 egjs is registered as a package with Bower. You can install the latest version of egjs with the command.
