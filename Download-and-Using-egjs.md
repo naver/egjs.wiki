@@ -37,9 +37,9 @@ https://github.com/naver/egjs-cli
 ### 2. Download dependency library
 egjs has following dependencies.
 
-|[jQuery](https://jquery.com/)|[hammer.js](http://hammerjs.github.io/)|[Outlayer](https://github.com/metafizzy/outlayer/)|
-|---|---|---|---|
-|1.7.0+ |2.0.4+|1.4.1+|
+|[jQuery](https://jquery.com/)|[hammer.js](http://hammerjs.github.io/)|
+|---|---|---|
+|1.7.0+ |2.0.4+|
 - Except `jQuery`, others are not mandatory. Required dependencies may differ according components.
 
  
@@ -79,22 +79,6 @@ if you want to use hammer.js in IE8, you should include `hammerjs-compatible` be
 For more information about hammerjs-compatible, please check following link.  
 https://github.com/naver/hammerjs-compatible  
 
-#### outlayer
-`eg.infiniteGrid` component requires `outlayer` library before using.  
-
-For more information about outlayer download, please check following link.  
-https://github.com/metafizzy/outlayer#install
-```
-bower install outlayer
-npm install outlayer
-```
-
-you can see following message when you didn't include outlayer library.
-```
-[egjs] The 4th argument of infiniteGrid is missing.
-Download Outlayer from [https://github.com/metafizzy/outlayer/].
-```
-
 
 ## How to use
 ### 1. Load dependency library before eg.js(or eg.min.js) load.
@@ -110,19 +94,6 @@ Download Outlayer from [https://github.com/metafizzy/outlayer/].
 <script type="text/javascript" src="hammerjs.compatible.js"></script>
 <![endif]-->
 <script src="bower_components/hammer.js/hammer.js"></script>
-```
-#### 3) Load outlayer when you use eg.InfiniteGrid.
-```html
-<!-- outlayer (When you use eg.InfiniteGrid) -->
-<script src="bower_components/get-style-property/get-style-property.js"></script>
-<script src="bower_components/get-size/get-size.js"></script>
-<script src="bower_components/matches-selector/matches-selector.js"></script>
-<script src="bower_components/eventEmitter/EventEmitter.js"></script>
-<script src="bower_components/eventie/eventie.js"></script>
-<script src="bower_components/doc-ready/doc-ready.js"></script>
-<script src="bower_components/fizzy-ui-utils/utils.js"></script>
-<script src="bower_components/outlayer/item.js"></script>
-<script src="bower_components/outlayer/outlayer.js"></script>
 ```
 ### 2. Load egjs
 ```html
