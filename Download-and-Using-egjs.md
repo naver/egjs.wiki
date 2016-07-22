@@ -27,12 +27,12 @@ $ npm install bower -g
 $ bower install egjs
 ```
 
-#### Using egjs-cli
-egjs is composed of many components and they have many dependencies.
-if you want to create custom build, use `egjs-cli`
-
-For more information, please check following link.  
-https://github.com/naver/egjs-cli
+#### Downloading egjs using NPM
+egjs is registered as a package with NPM. You can install the latest version of egjs with the command.
+```bash
+# intall egjs using NPM
+$ npm install egjs
+```
 
 ### 2. Download dependency library
 egjs has following dependencies.
