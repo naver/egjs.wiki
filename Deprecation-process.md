@@ -24,7 +24,7 @@
 
           ex. Deprecated on 1.0.0, and when the 4th release is 1.4.0,
               then remove happens on 1.4.0 release.
-              (* Bear in mind, when remove occurs, MAJOR version will be increased)
+              (* Bear in mind, when remove occurs, MAJOR version should be increased)
    - Open a new issue with `Deprecation from x.x.x` title with derecated issue number, for manage purposes, which will be used on complete remove stage.
 
 ### 3. Versioning
