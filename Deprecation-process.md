@@ -1,4 +1,4 @@
-### 1. When option/method agreed to deprecate, then
+### 1. When method/property agreed to deprecate, then
 - Mark with JSDoc using `@deprecated` tag.
 
 ```js
