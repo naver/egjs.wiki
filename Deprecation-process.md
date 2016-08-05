@@ -31,4 +31,5 @@
 - egjs is adopting [Semantic Versioning](http://semver.org/) on versioning rule.
    When deprecation happens, MAJOR version will be increased.
 
-         ex. When deprecated codes are removed on 1.4.0, then the release version will be '2.0.0' instead of 1.4.0
+         ex. When deprecated codes are removed on 1.4.0,
+             then the release version will be '2.0.0' instead of 1.4.0
