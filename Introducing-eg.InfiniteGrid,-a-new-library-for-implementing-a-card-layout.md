@@ -25,7 +25,7 @@ First, it provides a layout functionality that stacks up cards with the "float:l
 
 Second, it provides a responsive layout functionality that rearrange cards to fit them to the screen size.
 
-![Responsive layout](https://d2.naver.com/content/images/2016/09/helloworld-1545-5.png)
+![Responsive layout](http://d2.naver.com/content/images/2016/09/helloworld-1545-5.png)
 
 In addition, it also provides a functionality that adds an animation effect while rearranging the layout.
 
