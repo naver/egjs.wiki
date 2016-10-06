@@ -2,7 +2,7 @@ Cards are predominant design pattern that helps users quickly skim and consume v
 
 !For detailed information on cards, see "[Why cards are the future of the web](https://blog.intercom.io/why-cards-are-the-future-of-the-web/)" written by Paul Adams, VP of Product at [Intercom](https://www.intercom.io/).  
 
-[NAVER](https://en.wikipedia.org/wiki/Naver), popular Web portal in South Korea, is also using cards in its services and [NAVER Shopping](http://pc.shopping2.naver.com/) is one of the examples in which this the card-based layout is implemented.
+[NAVER](http://www.naver.com), popular Web portal in South Korea, is also using cards in its services and [NAVER Shopping](http://pc.shopping2.naver.com/) is one of the examples in which this the card-based layout is implemented.
 
 ![NAVER Shopping for mobile](http://d2.naver.com/content/images/2016/09/helloworld-1545-2.png)
 
