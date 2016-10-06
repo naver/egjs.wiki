@@ -1,5 +1,3 @@
-# Introducing eg.InfiniteGrid, a new library for implementing a card layout
-
 Cards are predominant design pattern that helps users quickly skim and consume various content. Cards were first presented on [Pinterest](https://www.pinterest.com/) and have spread around the world. Cards are currently dominating web design, which has been used even for Twitter, Google, and Facebook.
 
 !For detailed information on cards, see "[Why cards are the future of the web](https://blog.intercom.io/why-cards-are-the-future-of-the-web/)" written by Paul Adams, VP of Product at [Intercom](https://www.intercom.io/).  
