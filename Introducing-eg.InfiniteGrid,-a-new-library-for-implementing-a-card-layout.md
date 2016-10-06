@@ -6,9 +6,9 @@ Cards are predominant design pattern that helps users quickly skim and consume v
 
 [NAVER](https://en.wikipedia.org/wiki/Naver), popular Web portal in South Korea, is also using cards in its services and [NAVER Shopping](http://pc.shopping2.naver.com/) is one of the examples in which this the card-based layout is implemented.
 
-![NAVER Shopping for mobile](http://d2.naver.com/content/images/2016/09/helloworld-1545-2.png)
+![NAVER Shopping for mobile](https://d2.naver.com/content/images/2016/09/helloworld-1545-2.png)
 
-![NAVER Shopping for desktop](http://d2.naver.com/content/images/2016/09/helloworld-1545-3.png)
+![NAVER Shopping for desktop](https://d2.naver.com/content/images/2016/09/helloworld-1545-3.png)
 
 Before taking up the main subject, I'd like to talk about [Masonry](http://masonry.desandro.com/), an open source library that helps you easily implement this layout. 
 This grid layout library, made by David DeSandro, has racked up more than 10,000 GitHub stars, which means it gains huge popularity among developers; it is easy to use and supports a number of third-party products. NAVER Shopping, in fact, was initially implemented by using Masonry. However, it has now been replaced by [eg.InfiniteGrid](http://naver.github.io/egjs/latest/doc/eg.InfiniteGrid.html), one of the [egjs](https://github.com/naver/egjs) modules.
@@ -23,11 +23,11 @@ Masonry provides two main functionalities.
 
 First, it provides a layout functionality that stacks up cards with the "float:left" property to the left or right.
 
-![Basic layout](http://d2.naver.com/content/images/2016/09/helloworld-1545-4.png)
+![Basic layout](https://d2.naver.com/content/images/2016/09/helloworld-1545-4.png)
 
 Second, it provides a responsive layout functionality that rearrange cards to fit them to the screen size.
 
-![Responsive layout](http://d2.naver.com/content/images/2016/09/helloworld-1545-5.png)
+![Responsive layout](https://d2.naver.com/content/images/2016/09/helloworld-1545-5.png)
 
 In addition, it also provides a functionality that adds an animation effect while rearranging the layout.
 
@@ -142,7 +142,7 @@ To identify that speed, we measured the initial load time of Masonry and eg.Infi
 
 The following graph represents the average completion time to render a layout having 1,000 cards with text and images included; it had been tested for Masonry and eg.InfiniteGrid ten times each.
 
-![Time comparison in card rearrangement of Masonry and eg.InfiniteGrid](http://d2.naver.com/content/images/2016/09/helloworld-1545-6.png)
+![Time comparison in card rearrangement of Masonry and eg.InfiniteGrid](https://cloud.githubusercontent.com/assets/1383952/19138007/6407ca7a-8bb3-11e6-89d1-bd8ebea7684b.png)
 
 > **Test Page**  
 > - Masonry: http://codepen.io/sculove/debug/jAKZNE  
@@ -347,11 +347,11 @@ The following graph represents the memory usage of Masonry and eg.InfiniteGrid.
 
 For Masonry, the size of used memory is 30,082 kilobytes.
 
-![Memory usage of Masonry](http://d2.naver.com/content/images/2016/09/helloworld-1545-7.png)
+![Memory usage of Masonry](https://d2.naver.com/content/images/2016/09/helloworld-1545-7.png)
 
 For eg.InfiniteGrid, the size of used memory is 19,673 kilobytes.
 
-![Memory usage of eg.InfiniteGrid](http://d2.naver.com/content/images/2016/09/helloworld-1545-8.png)
+![Memory usage of eg.InfiniteGrid](https://d2.naver.com/content/images/2016/09/helloworld-1545-8.png)
 
 As you can see from the graphs, the size of used memory by using eg.InfiniteGrid (19,673 kilobytes) is less than two-thirds of that by using Masonry (30,082 kilobytes). eg.InfiniteGrid enables to keep a fixed number of DOM elements, thereby the memory usages remaining almost the same, no matter how much content is used. The memory usage with Masonry, however, continues to rise in such a case.
 
