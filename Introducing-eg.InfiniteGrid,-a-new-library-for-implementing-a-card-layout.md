@@ -83,7 +83,7 @@ dependencies</td>
 </tr>
 <tr>
 <td>File capacity (package)</td>
-<td>masonry.pkgd.min.js와 imagesloaded.pkgd.min.js: 28,954 bytes</td>
+<td>masonry.pkgd.min.js and imagesloaded.pkgd.min.js: 28,954 bytes</td>
 <td>infiniteGrid.pkgd.min.js: 15,950 bytes (except jQuery)</td>
 </tr>
 <tr>
