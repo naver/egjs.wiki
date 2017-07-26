@@ -23,7 +23,8 @@ Must be one of the following:
 * **chore**: Changes to the build process or tools and libraries such as documentation generation
 
 ### Module
-The moudle could be specifying egjs module of the commit change. For example flicking, persist, animate, scrollEnd, etc...
+The moudle could be specifying source files of the commit change.
+For example consts, LayoutManager, Axes, AnimationManager, InfiniteGrid, ImageLoaded, ...
 
 ### Subject
 The subject contains compact description of the change.
@@ -42,26 +43,26 @@ Ref http://forum.jquery.com/topic/jquery-v1-11-3-memory-leak //external referenc
 
 ## Eaxmples
 ```
-fix(movableCoord): update aborting animation logic
+fix(AnimationManager): update aborting animation logic
 
 Abort the animating post process when "tap" occurs or velocity is zero at inside border.
 
 Ref #30
 ```
 ```
-refector(persist): Remove plugin.js
+refector(InfiniteGrid): Separates eventHandler
 
-The plugin.js did not have to include project. It developing.
+Separate eventHandler from infiniteGrid.
 
 Ref #108
 ```
 ```
-test(movableCoord, flicking): event test for tap gesture
+test(InputObserver, PanInput): event test for tap gesture
 
 Ref #30
 ```
 ```
-style(movableCoord): Changed some code styles
+style(Coordinate): Changed some code styles
 
 Removed unnecessary parentheses
 Assigning array value using concat instead of each
