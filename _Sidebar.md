@@ -10,5 +10,5 @@
 - [1.x Commit Log Guidelines](https://github.com/naver/egjs/wiki/1.x-Commit-Log-Guidelines)
 
 # articles
-- [How to make Component event design?](https://github.com/naver/egjs-component/wiki/How-to-make-Component-event-design%3F) [Korean](https://github.com/naver/egjs-component/wiki/How-to-make-Component-event-design%3F-(ko))
+- [How to make Component event design?](https://github.com/naver/egjs-component/wiki/How-to-make-Component-event-design%3F) [[Korean]](https://github.com/naver/egjs-component/wiki/How-to-make-Component-event-design%3F-(ko))
 - [Introducing eg.InfiniteGrid, a new library for implementing a card layout](https://github.com/naver/egjs-infinitegrid/wiki/Introducing-eg.InfiniteGrid,-a-new-library-for-implementing-a-card-layout)
