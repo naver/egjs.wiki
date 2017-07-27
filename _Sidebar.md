@@ -8,7 +8,7 @@
 - [Downloading and Using egjs](https://github.com/naver/egjs/wiki/Downloading-and-Using-egjs)
 - [Module dependency](https://github.com/naver/egjs/wiki/Module-Dependency)
 - [1.x Deprecation-process](https://github.com/naver/egjs/wiki/1.x-Deprecation-process)
-- [1.x Commit Log Guidelines](https://github.com/naver/egjs/wiki/Commit-Log-Guidelines)
+- [1.x Commit Log Guidelines](https://github.com/naver/egjs/wiki/1.x-Commit-Log-Guidelines)
 
 # articles
 - [Introducing eg.InfiniteGrid, a new library for implementing a card layout](https://github.com/naver/egjs-infinitegrid/wiki/Introducing-eg.InfiniteGrid,-a-new-library-for-implementing-a-card-layout)
