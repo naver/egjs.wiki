@@ -1,4 +1,4 @@
-# egjs 2.x
+# egjs 2.x+
 
 
 # egjs 1.x
