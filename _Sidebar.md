@@ -1,1 +1,1 @@
-something
+# egjs 1.x
