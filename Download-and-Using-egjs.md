@@ -1,4 +1,3 @@
-# Downloading and Using egjs
 ## Table of Contents
 1. [How to download](#how-to-download)
 2. [How to use](#how-to-use)
