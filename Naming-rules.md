@@ -30,9 +30,9 @@ The Coding convention is modified version based on Airbnb JavaScript Style Guide
 
 - Use `PascalCase` only when naming constructors or classes [[link](https://github.com/naver/eslint-config-naver/blob/master/STYLE_GUIDE.md#22.3)]
   - Use `eg` namespace in ES5
-   ```
-   eg.Flicking, eg.Axes, eg.InfiniteGrid, eg.JqueryTransform
-   ```
+      ```
+      eg.Flicking, eg.Axes, eg.InfiniteGrid, eg.JqueryTransform
+      ```
   
 - Use `camelCase` when namespace, naming objects, functions, and instances [[link](https://github.com/naver/eslint-config-naver/blob/master/STYLE_GUIDE.md#22.2)]
 
