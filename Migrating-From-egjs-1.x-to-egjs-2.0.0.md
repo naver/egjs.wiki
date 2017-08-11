@@ -16,16 +16,27 @@ major changes in egjs 2.0 are as follows.
 egjs 2.0 provides each repository.
 `todo`
 
-### Change Break
-#### 1. eg.MovableCoord is completely rewritten under the name eg.Axes.
-If you used eg.Movablecoord, change it to eg.Axes.
+### BREAKING CHANGES
+#### 1. `eg.MovableCoord` is completely rewritten under the name `eg.Axes`
+If you used eg.Movablecoord, change it to eg.Axes.  
 
-For more information, see the following: 
+For more information, see the following:  
 https://naver.github.io/egjs-axes/
 
 #### 2. `option` method of eg.Component is removed.
 
-#### 3. egjs 2.0 no longer provides jquery plugins. (expect jQuery.animate/pause/resume)
+#### 3. no longer provides eg namespace utilities.
+> `eg.agent` is still provided by the [egjs-agent](https://github.com/naver/egjs-agent) module
+- eg.cancelAnimationFrame
+- eg.isHWAccelerable
+- eg.isPortrait
+- eg.isTransitional
+- eg.requestAnimationFrame
+- eg.translate
+
+#### 4. no longer provides jQuery plugins. (expect jQuery.animate/pause/resume)
+> jQuery.animate/pause/resume are still provided by the [egjs-jquery-transform](https://github.com/naver/egjs-jquery-transform) and [egjs-jquery-pauseresume](https://github.com/naver/egjs-jquery-pauseresume) modules
+
 - jQuery.persist(key, state)
 - jQuery.fn.flicking()
 - jQuery.fn.infiniteGrid()
@@ -43,4 +54,26 @@ https://naver.github.io/egjs-axes/
   - infiniteGrid:prepend
   - visible:change
 
-#### 4. Removed `rotate` event of jQuery.
+#### 4. provides `eg.rotate` instead of a `rotate` event of jQuery.
+> rotate event is still provided by the [egjs-rotate](https://github.com/naver/egjs-rotate) module
+
+you should use the `eg-rotate` module.
+
+##### egjs 1.x
+   ```js
+   $(window).on("rotate", handler);
+   $(window).off("rotate", handler);
+   $(window).off("rotate");
+   ```
+
+##### egjs 2.0.0
+   ```js
+   // bind rotate event
+   eg.rotate.on(handler);
+
+   // unbind rotate event
+   eg.rotate.off(handler);
+
+   // or unbind all the rotate event binds
+   eg.rotate.off();
+   ```
