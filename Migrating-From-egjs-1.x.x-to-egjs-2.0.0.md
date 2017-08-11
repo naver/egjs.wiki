@@ -112,6 +112,7 @@ persist.set("KEY",state);
 
 // get
 persist.get("KEY");
+```
 
 #### 7. `option` method of eg.Component is removed.
 
