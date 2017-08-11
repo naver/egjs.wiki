@@ -12,7 +12,7 @@ major changes in egjs 2.0 are as follows.
 - Some of the utility functions in eg namespace are separated by eg.Agent, eg.rotate.
 - Deprecated and Removed eg.Class, eg namespace utilities
 
-### Download
+### DOWNLOAD
 egjs 2.0 provides each repository. you can download each resource through npm.
 
 * [egjs-agent](https://github.com/naver/egjs-agent) `npm install @egjs/agent`
