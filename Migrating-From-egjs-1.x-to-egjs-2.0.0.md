@@ -57,8 +57,6 @@ https://naver.github.io/egjs-axes/
 #### 4. provides `eg.rotate` instead of a `rotate` event of jQuery.
 > rotate event is still provided by the [egjs-rotate](https://github.com/naver/egjs-rotate) module
 
-you should use the `eg-rotate` module.
-
 ##### egjs 1.x
    ```js
    $(window).on("rotate", handler);
