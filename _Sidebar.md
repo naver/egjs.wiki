@@ -1,6 +1,7 @@
 # egjs 2.x
 - [Commit Log Guidelines](https://github.com/naver/egjs/wiki/Commit-Log-Guidelines)
 - [Naming Rules](https://github.com/naver/egjs/wiki/Naming-rules)
+- [Migrating From egjs 1.x.x to egjs 2.0.0](https://github.com/naver/egjs/wiki/Migrating-From-egjs-1.x.x-to-egjs-2.0.0)
 
 # [egjs 1.x](https://github.com/naver/egjs/wiki/Home-1.x)
 
