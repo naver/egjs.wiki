@@ -25,7 +25,9 @@ https://naver.github.io/egjs-axes/
 
 #### 2. `option` method of eg.Component is removed.
 
-#### 3. no longer provides eg namespace utilities.
+#### 3. no longer provides eg.Class
+
+#### 4. no longer provides eg namespace utilities.
 > `eg.agent` is still provided by the [egjs-agent](https://github.com/naver/egjs-agent) module
 - eg.cancelAnimationFrame
 - eg.isHWAccelerable
@@ -34,7 +36,7 @@ https://naver.github.io/egjs-axes/
 - eg.requestAnimationFrame
 - eg.translate
 
-#### 4. no longer provides jQuery plugins. (expect jQuery.animate/pause/resume)
+#### 5. no longer provides jQuery plugins. (expect jQuery.animate/pause/resume)
 > jQuery.animate/pause/resume are still provided by the [egjs-jquery-transform](https://github.com/naver/egjs-jquery-transform) and [egjs-jquery-pauseresume](https://github.com/naver/egjs-jquery-pauseresume) modules
 
 - jQuery.persist(key, state)
@@ -54,7 +56,7 @@ https://naver.github.io/egjs-axes/
   - infiniteGrid:prepend
   - visible:change
 
-#### 5. provides `eg.rotate` instead of a `rotate` event of jQuery.
+#### 6. provides `eg.rotate` instead of a `rotate` event of jQuery.
 > rotate event is still provided by the [egjs-rotate](https://github.com/naver/egjs-rotate) module
 
 ##### egjs 1.x
