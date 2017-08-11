@@ -33,11 +33,9 @@ If you used eg.Movablecoord, change it to eg.Axes.
 For more information, see the following:  
 https://naver.github.io/egjs-axes/
 
-#### 2. `option` method of eg.Component is removed.
+#### 2. no longer provides eg.Class
 
-#### 3. no longer provides eg.Class
-
-#### 4. no longer provides eg namespace utilities.
+#### 3. no longer provides eg namespace utilities.
 > `eg.agent` is still provided by the [egjs-agent](https://github.com/naver/egjs-agent) module
 - eg.cancelAnimationFrame
 - eg.isHWAccelerable
@@ -46,10 +44,10 @@ https://naver.github.io/egjs-axes/
 - eg.requestAnimationFrame
 - eg.translate
 
-#### 5. no longer provides jQuery plugins. (expect jQuery.animate/pause/resume)
+#### 4. no longer provides jQuery plugins. (expect jQuery.animate/pause/resume)
 > jQuery.animate/pause/resume are still provided by the [egjs-jquery-transform](https://github.com/naver/egjs-jquery-transform) and [egjs-jquery-pauseresume](https://github.com/naver/egjs-jquery-pauseresume) modules
 
-- jQuery.persist(key, state)
+- jQuery.persist()
 - jQuery.fn.flicking()
 - jQuery.fn.infiniteGrid()
 - jQuery.fn.visible()
@@ -66,7 +64,7 @@ https://naver.github.io/egjs-axes/
   - infiniteGrid:prepend
   - visible:change
 
-#### 6. provides `eg.rotate` instead of a `rotate` event of jQuery.
+#### 5. provides `eg.rotate` instead of a `rotate` event of jQuery.
 > rotate event is still provided by the [egjs-rotate](https://github.com/naver/egjs-rotate) module
 
 ##### egjs 1.x.x
@@ -93,7 +91,7 @@ https://naver.github.io/egjs-axes/
    eg.rotate.off();
    ```
 
-#### 7. provides `eg.Persist` instead of a `persist` method of jQuery.  
+#### 6. provides `eg.Persist` instead of a `persist` method of jQuery.  
 > Each persist instance has an independent store.
 
 ##### egjs 1.x.x
@@ -114,4 +112,6 @@ persist.set("KEY",state);
 
 // get
 persist.get("KEY");
+
+#### 7. `option` method of eg.Component is removed.
 
