@@ -82,3 +82,26 @@ https://naver.github.io/egjs-axes/
    // or unbind all the rotate event binds
    eg.rotate.off();
    ```
+
+#### 7. provides `eg.Persist` instead of a `persist` method of jQuery.  
+Each persist instance has an independent store.
+
+##### egjs 1.x.x
+```js
+// set
+$.persist("KEY",state);
+
+// get
+$.persist("KEY");
+```
+
+##### egjs 2.0.0
+```js
+const persist = new eg.Persist("componentID");
+
+// set
+persist.set("KEY",state);
+
+// get
+persist.get("KEY");
+
