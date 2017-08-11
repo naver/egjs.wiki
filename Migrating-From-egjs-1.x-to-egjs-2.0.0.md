@@ -14,24 +14,33 @@ major changes in egjs 2.0 are as follows.
 
 ### Download
 egjs 2.0 provides each repository.
-you can downlo
+`todo`
 
+### Change Break
+#### 1. eg.MovableCoord is completely rewritten under the name eg.Axes.
+If you used eg.Movablecoord, change it to eg.Axes.
 
-$$$
+For more information, see the following: 
+https://naver.github.io/egjs-axes/
 
-### [egjs-agent](https://github.com/naver/egjs-agent)
-Separated module from the “agent” method in eg namesapce utility.
+#### 2. `option` method of eg.Component is removed.
 
+#### 3. egjs 2.0 no longer provides jquery plugins. (expect jQuery.animate/pause/resume)
+- jQuery.persist(key, state)
+- jQuery.fn.flicking()
+- jQuery.fn.infiniteGrid()
+- jQuery.fn.visible()
+- jQuery custom events
+  - rotate
+  - scrollEnd
+  - flicking:beforeFlickStart
+  - flicking:beforeRestore
+  - flicking:flick
+  - flicking:flickEnd
+  - flicking:restore
+  - infiniteGrid:append
+  - infiniteGrid:layoutComplete
+  - infiniteGrid:prepend
+  - visible:change
 
-
-
-eg.agent(
-* [egjs-axes](https://github.com/naver/egjs-axes)
-* [egjs-component](https://github.com/naver/egjs-component)
-* [egjs-flicking](https://github.com/naver/egjs-flicking)
-* [egjs-infinitegrid](https://github.com/naver/egjs-infinitegrid)
-* [egjs-persist](https://github.com/naver/egjs-persist)
-* [egjs-rotate](https://github.com/naver/egjs-rotate)
-* [egjs-visible](https://github.com/naver/egjs-visible)
-* [egjs-jquery-pauseresume](https://github.com/naver/egjs-jquery-pauseresume)
-* [egjs-jquery-transform](https://github.com/naver/egjs-jquery-transform)
+#### 4. Removed `rotate` event of jQuery.
