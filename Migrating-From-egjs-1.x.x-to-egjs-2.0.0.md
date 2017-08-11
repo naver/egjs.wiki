@@ -13,8 +13,18 @@ major changes in egjs 2.0 are as follows.
 - Deprecated and Removed eg.Class, eg namespace utilities
 
 ### Download
-egjs 2.0 provides each repository.
-`todo`
+egjs 2.0 provides each repository. you can download each resource through npm.
+
+* [egjs-agent](https://github.com/naver/egjs-agent) `npm install @egjs/agent`
+* [egjs-axes](https://github.com/naver/egjs-axes) `npm install @egjs/axes`
+* [egjs-component](https://github.com/naver/egjs-component) `npm install @egjs/component`
+* [egjs-flicking](https://github.com/naver/egjs-flicking) `npm install @egjs/flicking`
+* [egjs-infinitegrid](https://github.com/naver/egjs-infinitegrid) `npm install @egjs/infinitegrid`
+* [egjs-persist](https://github.com/naver/egjs-persist) `npm install @egjs/persist`
+* [egjs-rotate](https://github.com/naver/egjs-rotate) `npm install @egjs/rotate`
+* [egjs-visible](https://github.com/naver/egjs-visible) `npm install @egjs/visible`
+* [egjs-jquery-pauseresume](https://github.com/naver/egjs-jquery-pauseresume) `npm install @egjs/jquery-pauseresume`
+* [egjs-jquery-transform](https://github.com/naver/egjs-jquery-transform) `npm install @egjs/jquery-transform`
 
 ### BREAKING CHANGES
 #### 1. `eg.MovableCoord` is completely rewritten under the name `eg.Axes`
@@ -84,7 +94,7 @@ https://naver.github.io/egjs-axes/
    ```
 
 #### 7. provides `eg.Persist` instead of a `persist` method of jQuery.  
-Each persist instance has an independent store.
+> Each persist instance has an independent store.
 
 ##### egjs 1.x.x
 ```js
