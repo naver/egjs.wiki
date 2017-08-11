@@ -1,4 +1,4 @@
-egjs 2.0.0 rewrote egjs 1.x to separate the components of egjs 1.x into independent projects
+egjs 2.0.0 rewrote egjs 1.x.x to separate the components of egjs 1.x.x into independent projects
 
 - to keep lighter and concentrating the feature as is
 - to have competitive functionality
