@@ -54,7 +54,7 @@ https://naver.github.io/egjs-axes/
   - infiniteGrid:prepend
   - visible:change
 
-#### 4. provides `eg.rotate` instead of a `rotate` event of jQuery.
+#### 5. provides `eg.rotate` instead of a `rotate` event of jQuery.
 > rotate event is still provided by the [egjs-rotate](https://github.com/naver/egjs-rotate) module
 
 ##### egjs 1.x
