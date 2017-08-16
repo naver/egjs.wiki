@@ -1,4 +1,4 @@
-![](https://naver.github.io/egjs/assets/img/logotype1_black.svg)
+![](https://naver.github.io/egjs/img/logotype1_black.svg)
 
 # egjs
 egjs is a jQuery-based JavaScript library consisting of UI interactions, effects, and utilities, which brings easiest and fastest way to build a web application in your way.
