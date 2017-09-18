@@ -42,7 +42,7 @@ https://naver.github.io/egjs-axes/
 - eg.isPortrait : It is still provided by [egjs-rotate#isVertical](https://naver.github.io/egjs-rotate/release/latest/doc/eg.rotate.html#.isVertical)
 - eg.isTransitional
 - eg.requestAnimationFrame
-- eg.translate : It is still provided by [eg.translate.js] (https://gist.github.com/ajaxpf/06f50c57b3e91863b96029bc5c3046ca) at gist.
+- eg.translate : It is still provided by [eg.translate.js](https://gist.github.com/ajaxpf/06f50c57b3e91863b96029bc5c3046ca) at gist.
 
 #### 4. no longer provides jQuery plugins. (expect jQuery.animate/pause/resume)
 > jQuery.animate/pause/resume are still provided by the [egjs-jquery-transform](https://github.com/naver/egjs-jquery-transform) and [egjs-jquery-pauseresume](https://github.com/naver/egjs-jquery-pauseresume) modules
