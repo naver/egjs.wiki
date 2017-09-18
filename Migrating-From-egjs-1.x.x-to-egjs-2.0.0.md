@@ -39,7 +39,7 @@ https://naver.github.io/egjs-axes/
 > `eg.agent` is still provided by the [egjs-agent](https://github.com/naver/egjs-agent) module
 - eg.cancelAnimationFrame
 - eg.isHWAccelerable
-- eg.isPortrait
+- eg.isPortrait : It is still provided by [egjs-rotate#isVertical](https://naver.github.io/egjs-rotate/release/latest/doc/eg.rotate.html#.isVertical)
 - eg.isTransitional
 - eg.requestAnimationFrame
 - eg.translate
