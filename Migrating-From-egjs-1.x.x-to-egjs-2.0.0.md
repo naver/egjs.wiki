@@ -36,8 +36,6 @@ https://naver.github.io/egjs-axes/
 #### 2. no longer provides eg.Class
 > You can download eg.Class from [eg.Class.js](https://gist.github.com/ajaxpf/c8d7fd5b4305e8e2ece301593e27c4c7) in gist.
 
-https://gist.github.com/ajaxpf/c8d7fd5b4305e8e2ece301593e27c4c7
-
 #### 3. no longer provides eg namespace utilities.
 > `eg.agent` is still provided by the [egjs-agent](https://github.com/naver/egjs-agent) module
 - eg.isHWAccelerable : you can download it from [eg.isHWAccelerable.js](https://gist.github.com/ajaxpf/36689813593f68374dbf921ad6cc2003) in gist.
