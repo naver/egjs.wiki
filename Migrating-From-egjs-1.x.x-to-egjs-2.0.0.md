@@ -38,11 +38,11 @@ https://naver.github.io/egjs-axes/
 #### 3. no longer provides eg namespace utilities.
 > `eg.agent` is still provided by the [egjs-agent](https://github.com/naver/egjs-agent) module
 - eg.cancelAnimationFrame
-- eg.isHWAccelerable : It is still provided by gist [eg.isHWAccelerable.js](https://gist.github.com/ajaxpf/36689813593f68374dbf921ad6cc2003)
+- eg.isHWAccelerable : It is still provided by [eg.isHWAccelerable.js](https://gist.github.com/ajaxpf/36689813593f68374dbf921ad6cc2003) at gist.
 - eg.isPortrait : It is still provided by [egjs-rotate#isVertical](https://naver.github.io/egjs-rotate/release/latest/doc/eg.rotate.html#.isVertical)
 - eg.isTransitional
 - eg.requestAnimationFrame
-- eg.translate : It is still provided by gist [eg.translate.js](https://gist.github.com/ajaxpf/06f50c57b3e91863b96029bc5c3046ca)
+- eg.translate : It is still provided by [eg.translate.js] (https://gist.github.com/ajaxpf/06f50c57b3e91863b96029bc5c3046ca) at gist.
 
 #### 4. no longer provides jQuery plugins. (expect jQuery.animate/pause/resume)
 > jQuery.animate/pause/resume are still provided by the [egjs-jquery-transform](https://github.com/naver/egjs-jquery-transform) and [egjs-jquery-pauseresume](https://github.com/naver/egjs-jquery-pauseresume) modules
