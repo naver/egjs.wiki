@@ -41,7 +41,7 @@ Ref #123 //reference of GitHub issue
 Ref http://forum.jquery.com/topic/jquery-v1-11-3-memory-leak //external reference
 ```
 
-## Eaxmples
+## Examples
 ```
 fix(AnimationManager): update aborting animation logic
 
