@@ -114,5 +114,38 @@ persist.set("KEY",state);
 persist.get("KEY");
 ```
 
+##### 6.1 Use Persist Migrate Plugin  for easy migration.  
+Persist Migrate makes migration easy, by restoring the APIs that were removed.
+
+###### Download
+The Persist Migrate file can be obtained from the link below.
+* https://github.com/naver/egjs-persist/blob/2.1.0/dist/persist-migrate.min.js
+
+###### Usage
+In your web page, load this plugin after the script tag for Persist, for example:
+```
+<script src="persist.min.js"></script>
+<script src="persist-migrate.min.js"></script>
+```
+
+###### Migrate
+You only need to change the namespace of the Persist module.
+
+```js
+//// Legacy code with persist v1
+// set
+$.persist("KEY",state);
+
+// get
+$.persist("KEY");
+
+//// Migrated code with persist v2 and persist-migrate
+// set
+eg.Persist("KEY",state);
+
+// get
+eg.Persist("KEY");
+```
+
 #### 7. `option` method of eg.Component is removed.
 
