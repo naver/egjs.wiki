@@ -50,7 +50,7 @@ Abort the animating post process when "tap" occurs or velocity is zero at inside
 Ref #30
 ```
 ```
-refector(InfiniteGrid): Separates eventHandler
+refactor(InfiniteGrid): Separates eventHandler
 
 Separate eventHandler from infiniteGrid.
 
