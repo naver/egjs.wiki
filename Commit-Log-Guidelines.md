@@ -50,7 +50,7 @@ Abort the animating post process when "tap" occurs or velocity is zero at inside
 Ref #30
 ```
 ```
-refactor(InfiniteGrid): Separates eventHandler
+refactor(InfiniteGrid): separates eventHandler
 
 Separate eventHandler from infiniteGrid.
 
@@ -62,7 +62,7 @@ test(InputObserver, PanInput): event test for tap gesture
 Ref #30
 ```
 ```
-style(Coordinate): Changed some code styles
+style(Coordinate): changed some code styles
 
 Removed unnecessary parentheses
 Assigning array value using concat instead of each
