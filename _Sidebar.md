@@ -1,4 +1,5 @@
 - [Deprecation process](https://github.com/naver/egjs/wiki/Deprecation-process)
+- [Polyfill policy](https://github.com/naver/egjs/wiki/Polyfill-policy)
 
 # egjs 2.x
 - [Naming Rules](https://github.com/naver/egjs/wiki/Naming-rules)
