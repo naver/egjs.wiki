@@ -1,3 +1,4 @@
+# English
 > The polyfill policy of egjs is as follows.
 
 ## Scopes that the user does not need to know
@@ -9,7 +10,7 @@
 
 The component specifies the browser version that can be used independently, and when the browser coverage is expanded by using the polyfill, the required polyfill method is displayed and written together with the browser version that is widened.
 
-
+# 한국어
 > egjs polyfill 정책은 아래를 따른다.
 
 ## 사용자는 몰라도 되는 영역
